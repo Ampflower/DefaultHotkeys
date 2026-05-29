@@ -20,6 +20,6 @@
     "${mod_id}.mixins.json"
   ],
   "depends": {
-    "minecraft": [${supported_minecraft_versions}]
+    "minecraft": ">=26.1"
   }
 }
